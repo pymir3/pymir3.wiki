@@ -8,6 +8,11 @@ These are the implementations whose results were published in my ICASSP-2013 pap
     Precision: mean=0.875087, std_dev=0.050964
     F-Measure: mean=0.876434, std_dev=0.062336
 
+    sh scripts/icassp2013_tavares.sh datasets/Piano    
+    Recall:    mean=0.718152, std_dev=0.196977
+    Precision: mean=0.870357, std_dev=0.131552
+    F-Measure: mean=0.762015, std_dev=0.148388
+
     sh scripts/icassp2013_baseline_betabase.sh datasets/Piano
     Recall:    mean=0.898522, std_dev=0.057683
     Precision: mean=0.875265, std_dev=0.073308
