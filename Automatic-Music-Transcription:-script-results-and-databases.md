@@ -13,7 +13,15 @@ These are the implementations whose results were published in my ICASSP-2013 pap
     Precision: mean=0.870357, std_dev=0.131552
     F-Measure: mean=0.762015, std_dev=0.148388
 
+## Calculating bases using beta-divergence
+I managed to get a slightly better result using beta-divergence to estimate the base, instead of the mean I used in the original work.
+
     sh scripts/icassp2013_baseline_betabase.sh datasets/Piano
     Recall:    mean=0.898522, std_dev=0.057683
     Precision: mean=0.875265, std_dev=0.073308
     F-Measure: mean=0.884614, std_dev=0.054475
+
+    sh scripts/icassp2013_tavares_betabase.sh datasets/Piano    
+    Recall:    mean=0.744388, std_dev=0.219896
+    Precision: mean=0.864235, std_dev=0.121088
+    F-Measure: mean=0.769540, std_dev=0.156460
